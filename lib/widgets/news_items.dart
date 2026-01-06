@@ -13,7 +13,7 @@ class NewsItems extends StatelessWidget {
       child: Row(
         children:[
 
-          Image.network("$newsImg",
+          Image.network(newsImg,
             width: 150,
             height: 110,),
           SizedBox(width:16 ),

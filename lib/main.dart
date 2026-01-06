@@ -6,7 +6,6 @@ import 'package:new_app_iti/features/result_screens/result_view.dart';
 import 'package:new_app_iti/features/search/search_screen.dart';
 import 'package:new_app_iti/features/splash/splash_screen.dart';
 
-import 'features/HomeNav/home_nav.dart';
 import 'features/home_Screen/home_cuibit.dart';
 
 void main() {
@@ -29,7 +28,7 @@ class MyApp extends StatelessWidget {
         // home: SearchScreen(),
         // home:ResultScreen(),
         // home: DetailScreen(),
-        home: BottomNavBar(),
+        home: Splash(),
       ),
     );
   }
