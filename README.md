@@ -22,6 +22,12 @@ Includes **Search** with smooth UX states (loading / empty / error).
 
 ---
 
+## 🎥 Demo Video
+
+[<img src="assets/screen shot/splash.jpeg" width="220" />](https://drive.google.com/file/d/1FSGKAXN8gUm73c_w3KeB2Zw6rIQWSSDJ/view?usp=sharing)
+
+---
+
 ## 📸 Screenshots
 
 <p float="left">
@@ -33,6 +39,3 @@ Includes **Search** with smooth UX states (loading / empty / error).
 
 ---
 
-## 🎥 Demo Video
-
-[<img src="assets/screen shot/splash.jpeg" width="220" />](https://drive.google.com/file/d/1FSGKAXN8gUm73c_w3KeB2Zw6rIQWSSDJ/view?usp=sharing)
