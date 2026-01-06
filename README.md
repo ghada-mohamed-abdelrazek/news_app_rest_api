@@ -1,16 +1,38 @@
-# new_app_iti
+# 🗞️ News App (Flutter)
 
-A new Flutter project.
+A simple and clean **News Application** built with **Flutter**, using **BLoC/Cubit** for state management and **REST API** integration.  
+Includes **Search** with smooth UX states (loading / empty / error).
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+##  Features
+- Fetch latest news from REST API
+- Categories / News list
+- Article details screen
+- Search news
+- Loading, empty, and error states (retry)
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+##  Tech Stack
+- Flutter
+- BLoC / Cubit
+- Dio (or http)
+- REST API
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## 📸 Screenshots
+
+<p float="left">
+  <img src="assets/screen shot/splash.jpeg" width="220" />
+  <img src="assets/screen shot/home.jpeg" width="220" />
+  <img src="assets/screen shot/search.jpeg" width="220" />
+  <img src="assets/screen shot/result.jpeg" width="220" />
+</p>
+
+---
+
+## 🎥 Demo Video
+
+[<img src="assets/screen shot/splash.jpeg" width="220" />](https://drive.google.com/file/d/1FSGKAXN8gUm73c_w3KeB2Zw6rIQWSSDJ/view?usp=sharing)
